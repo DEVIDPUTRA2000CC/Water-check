@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Archiii</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="petal-field" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <main class="page-shell">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">no reason &middot; just vibes</p>
+          <h1 id="page-title">Archiii</h1>
+          <p class="intro">
+            Did you drink enough water today?
+          </p>
+          <button class="music-button" type="button" data-music-button aria-label="Play On Melancholy Hill">
+            <span class="music-icon" aria-hidden="true"></span>
+            <span data-music-label>play the song</span>
+          </button>
+        </div>
+
+        <figure class="polaroid main-photo">
+          <img src="assets/archiii-main.jpg" alt="Archiii smiling while holding a paper heart">
+          <figcaption>her, accidentally becoming the reason this exists</figcaption>
+        </figure>
+      </section>
+
+      <section class="letter" aria-label="A tiny no-reason note">
+        <p>
+          I know this is random. Like, properly random. But maybe random things are
+          allowed when someone makes your day feel a little lighter.
+        </p>
+        <p>
+          <strong>I have one very serious question: should you read a tiny bit into this?</strong>
+        </p>
+        <p class="last-line">
+          Okay fine, maybe read a tiny bit into it. Just a tiny bit.
+        </p>
+      </section>
+
+      <section class="game-panel" aria-labelledby="game-title">
+        <div class="game-copy">
+          <p class="eyebrow">classified mission</p>
+          <h2 id="game-title">catch 12 petals</h2>
+          <p>
+            Your prize is absolutely unnecessary, slightly suspicious, and worth it.
+          </p>
+        </div>
+
+        <div class="game-stats" aria-live="polite">
+          <span><strong data-score>0</strong>/12 caught</span>
+          <button class="secondary-button" type="button" data-restart>restart</button>
+        </div>
+
+        <div class="game-stage" data-game-stage aria-label="Petal catching game">
+          <button class="start-button" type="button" data-start>start mission</button>
+        </div>
+
+        <div class="prize" data-prize hidden>
+          <p class="prize-kicker">mission cleared</p>
+          <p class="pizza-line">WoW You owe me a big pizza.</p>
+          <h2>fine, you earned the funny photo</h2>
+          <figure class="polaroid prize-photo">
+            <img src="assets/archiii-prize.jpg" alt="Archiii holding pizza with a suspicious expression">
+            <figcaption>her, finding out there was a secret level</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <audio data-audio src="assets/on-melancholy-hill.mp3" preload="metadata" loop></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
